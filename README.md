@@ -15,6 +15,10 @@ A payments and e-commerce platform across three repositories: the payment API, t
 - [payops-gitops](https://github.com/abdalrhman-mostafa/payops-gitops) - the Argo CD applications and the overlays
 - [Payops-ecommerce](https://github.com/abdalrhman-mostafa/Payops-ecommerce) - storefront and financial backend
 
+## Activity
+
+![Header, most used languages and the commit calendar, updated daily](github-metrics.svg)
+
 ## Elsewhere
 
 - Portfolio: https://abdalrhman-mostafa.github.io/portfolio/
