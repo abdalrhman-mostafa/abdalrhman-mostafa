@@ -16,6 +16,9 @@ jobs:
   metrics:
     runs-on: ubuntu-latest
     steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
       - name: Render the light card
         uses: lowlighter/metrics@latest
         with:
@@ -27,12 +30,6 @@ jobs:
           config_timezone: Africa/Cairo
           config_output: svg
           config_display: column
-          plugin_languages: yes
-          plugin_languages_limit: 6
-          plugin_languages_sections: most-used
-          plugin_languages_details: percentage
-          plugin_languages_threshold: 2%
-          plugin_languages_ignored: html, css, scss, dockerfile, makefile, shell, batchfile
           plugin_calendar: yes
           plugin_calendar_limit: 1
 
@@ -50,11 +47,21 @@ jobs:
           extras_css: |
             svg { color: #8b949e; }
             .day[fill="#ebedf0"] { fill: #21262d; }
-          plugin_languages: yes
-          plugin_languages_limit: 6
-          plugin_languages_sections: most-used
-          plugin_languages_details: percentage
-          plugin_languages_threshold: 2%
-          plugin_languages_ignored: html, css, scss, dockerfile, makefile, shell, batchfile
           plugin_calendar: yes
           plugin_calendar_limit: 1
+
+      - name: Render the toolbox card
+        run: python3 .github/metrics/render_toolbox.py
+
+      - name: Commit the cards
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add github-metrics-light.svg github-metrics-dark.svg devops-toolbox-light.svg devops-toolbox-dark.svg
+          if git diff --staged --quiet; then
+            echo "Cards unchanged"
+          else
+            git commit -m "chore: refresh profile cards"
+            git pull --rebase --autostash
+            git push
+          fi
