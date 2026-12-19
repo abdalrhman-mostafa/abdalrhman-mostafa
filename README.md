@@ -19,7 +19,14 @@ A payments and e-commerce platform across three repositories: the payment API, t
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="github-metrics-dark.svg">
-  <img alt="Header, most used languages and the commit calendar, updated daily" src="github-metrics-light.svg">
+  <img alt="Header and the commit calendar, updated daily" src="github-metrics-light.svg">
+</picture>
+
+## Toolbox
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="devops-toolbox-dark.svg">
+  <img alt="DevOps toolbox: Kubernetes, Docker, Terraform, Ansible, Jenkins, Argo CD, Helm, Kustomize, AWS EKS and ECR, Prometheus, Grafana, GitHub Actions, Linux and Bash" src="devops-toolbox-light.svg">
 </picture>
 
 ## Elsewhere
