@@ -25,7 +25,7 @@ jobs:
           base: header
           config_timezone: Africa/Cairo
           config_output: svg
-          config_display: columns
+          config_display: column
           plugin_languages: yes
           plugin_languages_limit: 6
           plugin_languages_sections: most-used
