@@ -17,7 +17,10 @@ A payments and e-commerce platform across three repositories: the payment API, t
 
 ## Activity
 
-![Header, most used languages and the commit calendar, updated daily](github-metrics.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="github-metrics-dark.svg">
+  <img alt="Header, most used languages and the commit calendar, updated daily" src="github-metrics-light.svg">
+</picture>
 
 ## Elsewhere
 
